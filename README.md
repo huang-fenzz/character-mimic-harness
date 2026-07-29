@@ -4,6 +4,8 @@
 
 一套 AI 角色一致性控制管线，让同一个 AI 角色在任意场景下保持像素级面保一致。
 
+![LILITH 角色定妆](assets/lilith-character.png)
+
 ---
 
 ## 框架总览 · Four Dimensions
@@ -29,6 +31,14 @@ Harness 是缰绳。不是限制 AI，是**控制 AI**——让它每一次产�
 ## 验证案例 · LILITH
 
 **LILITH** 是本框架的标杆验证。同一个 AI 生成的角色，出现在 **9 个不同场景**下——自然光、暗场、夜景闪光、倒置角度——**每一张都是同一张脸**。
+
+<p align="center">
+  <img src="cases/lilith-face-consistency/scenes/星巴克-01-站姿咖啡师-v4.png" width="30%" alt="星巴克"/>
+  &nbsp;
+  <img src="cases/lilith-face-consistency/scenes/运动系列-晨跑-01迎光.png" width="30%" alt="晨跑"/>
+  &nbsp;
+  <img src="cases/lilith-face-consistency/scenes/微醺系列-微醺莉莉丝-A-前趴撑桌.png" width="30%" alt="微醺酒吧"/>
+</p>
 
 | 场景 | 光照 | 面部角度 | 一致性 |
 |------|------|---------|--------|
@@ -83,4 +93,4 @@ MIT
 
 ## 作者
 
-**songfen** · AI 解决方案架构师 · [@songfen](https://github.com/songfen)
+**songfen** · AI 解决方案架构师 · [@huang-fenzz](https://github.com/huang-fenzz)
