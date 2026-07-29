@@ -14,9 +14,13 @@ LILITH 是一个 AI 生成的角色。她出现在 9 个不同的场景中——
 
 | 文档 | 内容 |
 |------|------|
-| [pipeline.md](pipeline.md) | 四步管线详解（面参锚定→场景生成→精修修复→交付） |
-| [results.md](results.md) | 9 场景面保一致性验证结果 |
-| [prompts/](prompts/) | 可复用的 prompt 模板 |
+| [prompts/START-HERE.md](prompts/START-HERE.md) | **5 步上手指南（从这里开始）** |
+| [prompts/GENERIC-TEMPLATE.md](prompts/GENERIC-TEMPLATE.md) | **通用模板（填你自己的角色）** |
+| [prompts/face-anchor.md](prompts/face-anchor.md) | 面参 prompt（LILITH 版·填表参考） |
+| [prompts/scene-generate.md](prompts/scene-generate.md) | 场景生成 prompt（3 个完整示例） |
+| [prompts/edit-refine.md](prompts/edit-refine.md) | 精修修复 prompt（含实战案例） |
+| [pipeline.md](pipeline.md) | 四步管线详解 |
+| [results.md](results.md) | 9 场景面保验证结果 |
 
 ---
 

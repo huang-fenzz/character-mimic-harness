@@ -1,5 +1,7 @@
 # 精修修复 · Prompt 模板
 
+> **这是 LILITH 专用版。** 如果你要生成自己的角色，去 [GENERIC-TEMPLATE.md](GENERIC-TEMPLATE.md) 填表。
+
 > **用途**：场景生成后，对不完美的细节进行针对性修复。不重跑全管线。
 
 ## 核心原则

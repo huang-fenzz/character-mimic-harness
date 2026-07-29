@@ -1,5 +1,7 @@
 # 面参锚定 · Prompt 模板
 
+> **这是 LILITH 专用版。** 如果你要生成自己的角色，去 [GENERIC-TEMPLATE.md](GENERIC-TEMPLATE.md) 填表。
+
 > **用途**：锁定角色的全量视觉特征，后续所有生成都对齐这张参考图。
 
 ## 第一步：拍摄/选择参考图

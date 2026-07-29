@@ -1,5 +1,7 @@
 # 场景生成 · Prompt 模板
 
+> **这是 LILITH 专用版。** 如果你要生成自己的角色，去 [GENERIC-TEMPLATE.md](GENERIC-TEMPLATE.md) 填表。
+
 > **用途**：在不改变面部的前提下，让角色进入新场景。
 
 ## 核心原则
