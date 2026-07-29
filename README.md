@@ -4,38 +4,35 @@
 
 一套 AI 角色一致性控制管线，让同一个 AI 角色在任意场景下保持像素级面保一致。
 
+> ⚠️ **这是 prompt 工程方法论仓库，不是代码库。** LILITH 面参原图不在此仓库中——你需要用自己角色的正面定妆照替换。想看 LILITH 怎么做 → [验证案例](#验证案例--lilith)
+
 ![LILITH 角色定妆](assets/lilith-character.png)
 
 ---
 
-## 🚀 三步跑起来
+## 🚀 快速开始
 
-### 1. 配置你的生图 Key
+### 大多数人：3 分钟跑出第一张图
 
-打开 Hermes Agent，加载 `apikey-image-gen` skill，设置你的图片生成 API key。
+→ **[QUICKSTART.md](QUICKSTART.md)** — 填表 → copy-paste 到 Midjourney / Stable Diffusion。
 
-### 2. 加载技能
+不需要装 Hermes Agent，不需要读框架文档。含常见翻车修复。
 
-将 `skills/` 目录下的三个文件放到你的 Hermes Agent skills 目录：
+### 直接用 prompt 模板（不用任何 agent）
 
-```bash
-cp skills/character-mimic.skill.md ~/.hermes/profiles/<your-profile>/skills/creative/
-cp skills/character-mimic-edit.skill.md ~/.hermes/profiles/<your-profile>/skills/creative/
-```
+→ **[GENERIC-TEMPLATE.md](cases/lilith-face-consistency/prompts/GENERIC-TEMPLATE.md)** — 填 `{{变量}}` → 贴到 Midjourney / Stable Diffusion
 
-### 3. 设置参考图
+### Hermes Agent 用户：三步跑起来
 
-编辑 `character-mimic.skill.md`，把 `{{REFERENCE_IMAGE}}` 替换为你的角色正面定妆照路径。
+1. **配置生图 Key**：加载 `apikey-image-gen` skill，设置你的图片生成 API key
+2. **加载技能**：将 `skills/` 目录下的文件复制到你的 Hermes skills 目录：
+   ```bash
+   cp skills/character-mimic.skill.md ~/.hermes/profiles/<your-profile>/skills/creative/
+   cp skills/character-mimic-edit.skill.md ~/.hermes/profiles/<your-profile>/skills/creative/
+   ```
+3. **设置参考图**：编辑 `character-mimic.skill.md`，把 `{{REFERENCE_IMAGE}}` 替换为你的角色正面定妆照路径
 
 然后对 Hermes 说：**「帮我用参考图生成一个角色在咖啡馆的场景」**
-
----
-
-## 如果你不用 Hermes Agent
-
-直接 copy-paste prompt 模板：
-
-→ **[GENERIC-TEMPLATE.md](cases/lilith-face-consistency/prompts/GENERIC-TEMPLATE.md)** — 填表 → 贴到 Midjourney / Stable Diffusion
 
 ---
 
@@ -81,6 +78,7 @@ cp skills/character-mimic-edit.skill.md ~/.hermes/profiles/<your-profile>/skills
 ```
 character-mimic-harness/
 ├── README.md                        ← 你在这里
+├── QUICKSTART.md                    ← 💨 3 分钟跑出第一张图
 ├── skills/                          ← 🔧 Hermes Agent 可执行技能
 │   ├── character-mimic.skill.md     ← 主技能（路由 + 面参决策）
 │   └── character-mimic-edit.skill.md ← 编辑技能（场景陷阱 + 过滤绕过）
