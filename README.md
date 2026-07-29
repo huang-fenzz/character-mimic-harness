@@ -68,6 +68,10 @@ character-mimic-harness/
 │   ├── scene-adapt.md               ← 维度二：场景自适应
 │   ├── fail-recovery.md             ← 维度三：故障回退
 │   └── pipeline-trace.md            ← 维度四：过程可溯
+├── methodology/                     ← ⚡ 管线方法论（实战踩坑）
+│   ├── pipeline-architecture.md     ← 四条入口 + 面参决策
+│   ├── scene-traps-guide.md         ← 10 大场景陷阱及修复
+│   └── filter-bypass.md             ← 内容过滤绕过策略
 ├── cases/lilith-face-consistency/   ← 标杆验证案例
 │   ├── README.md                    ← 案例总览
 │   ├── pipeline.md                  ← 四步管线文档
