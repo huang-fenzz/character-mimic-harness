@@ -53,6 +53,8 @@ Harness 是缰绳。不是限制 AI，是**控制 AI**——让它每一次产�
 | 碎花裙 | 夜景闪光 | 正面全身 | ✅ |
 
 详细验证文档：[cases/lilith-face-consistency/](cases/lilith-face-consistency/)
+>
+> 想直接上手复现？从 [prompts/START-HERE.md](cases/lilith-face-consistency/prompts/START-HERE.md) 开始。
 
 ---
 
