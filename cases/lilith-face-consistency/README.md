@@ -14,8 +14,9 @@ LILITH 是一个 AI 生成的角色。她出现在 9 个不同的场景中——
 
 | 文档 | 内容 |
 |------|------|
-| [prompts/START-HERE.md](prompts/START-HERE.md) | **5 步上手指南（从这里开始）** |
-| [prompts/GENERIC-TEMPLATE.md](prompts/GENERIC-TEMPLATE.md) | **通用模板（填你自己的角色）** |
+| [prompts/QUICKSTART.md](prompts/QUICKSTART.md) | **💨 3 分钟跑出第一张图（Midjourney / SD）** |
+| [prompts/START-HERE.md](prompts/START-HERE.md) | 5 步上手指南（概念 + 完整流程） |
+| [prompts/GENERIC-TEMPLATE.md](prompts/GENERIC-TEMPLATE.md) | 通用模板（填你自己的角色） |
 | [prompts/face-anchor.md](prompts/face-anchor.md) | 面参 prompt（LILITH 版·填表参考） |
 | [prompts/scene-generate.md](prompts/scene-generate.md) | 场景生成 prompt（3 个完整示例） |
 | [prompts/edit-refine.md](prompts/edit-refine.md) | 精修修复 prompt（含实战案例） |

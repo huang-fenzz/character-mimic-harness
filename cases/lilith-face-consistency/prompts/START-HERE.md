@@ -1,3 +1,9 @@
+## 没时间看文档？
+
+→ **[QUICKSTART.md](QUICKSTART.md)** — 3 分钟跑出第一张图（含 Midjourney / Stable Diffusion 具体操作）
+
+---
+
 ## 你是新角色还是 LILITH？
 
 **→ 如果是你自己的角色**：打开 [GENERIC-TEMPLATE.md](GENERIC-TEMPLATE.md)，填表后用模板。
