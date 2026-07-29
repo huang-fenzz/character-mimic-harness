@@ -1,13 +1,13 @@
 ---
 name: character-mimic
-description: "AI 角色一致性生成——从参考图到多场景保持同一张脸。先走面参决策树，再走场景路由。配合 apikey-image-gen skill 使用。"
+description: "AI 角色一致性生成——从参考图到多场景保持同一张脸。先走面参决策树，再走场景路由。"
 version: 1.0.0
 author: songfen
 license: MIT
 metadata:
   category: creative
   tags: [character-consistency, face-anchor, image-generation, character-mimic]
-  depends_on: [apikey-image-gen]
+  depends_on: []
 ---
 
 # character-mimic
@@ -18,7 +18,7 @@ metadata:
 
 使用前需要在 Hermes Agent 中配置：
 
-1. **生图 API Key**：加载 `apikey-image-gen` skill 并设置你的 API key
+1. **生图 API Key**：接入你自己的图片生成 API key（如 Midjourney、Stable Diffusion、NanoBanana、Image2 等）
 2. **参考图路径**：更新本 skill 中的 `{{REFERENCE_IMAGE}}` 为你的角色正面定妆照路径
 3. **character-mimic-edit**：本 skill 的路由会引用 `character-mimic-edit`（场景编辑管线），请确保两个 skill 都在 skills/ 目录下
 

@@ -24,7 +24,7 @@
 
 ### Hermes Agent 用户：三步跑起来
 
-1. **配置生图 Key**：加载 `apikey-image-gen` skill，设置你的图片生成 API key
+1. **配置生图 API Key**：接入你自己的图片生成 API key（如 Midjourney、Stable Diffusion、NanoBanana、Image2 等）
 2. **加载技能**：将 `skills/` 目录下的文件复制到你的 Hermes skills 目录：
    ```bash
    cp skills/character-mimic.skill.md ~/.hermes/profiles/<your-profile>/skills/creative/
